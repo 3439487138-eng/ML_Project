@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# 模型和结果
+models/
+results/
+
+# 系统文件
+.DS_Store
